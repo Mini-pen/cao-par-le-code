@@ -1,0 +1,9 @@
+# Environnement Python (se recrée avec uv, voir README)
+.venv/
+__pycache__/
+*.pyc
+
+# Fichiers d'éditeur et système
+.DS_Store
+Thumbs.db
+*.swp
